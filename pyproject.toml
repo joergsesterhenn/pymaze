@@ -13,7 +13,7 @@ panda3d = "^1.10.15"
 
 [tool.poetry.group.dev.dependencies]
 ruff = "^0.11.2"
-pytest = "^8.3.5"
+pytest = "^9.0.3"
 
 [build-system]
 requires = ["poetry-core"]
